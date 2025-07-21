@@ -1,4 +1,5 @@
 import Header from '../header/header'
+import Footer from '../footer/footer'
 import style from './home.module.css'
 import pudim from '../assets/principalTeste.png'
 import Rosca from "../assets/roscadoce_mae.png"
@@ -85,6 +86,7 @@ export default function home() {
                 </div>
                 <a href="/produtos" className={style.btnSecondary}>Ver todos produtos</a>
             </div>
+            <Footer/>
         </>
     );
 }

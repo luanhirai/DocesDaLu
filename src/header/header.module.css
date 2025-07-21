@@ -27,17 +27,17 @@
     color: rgb(97, 63, 1);
 }
 
-.icon{
+.icon {
     margin-right: 20px;
     cursor: pointer;
     transition: all ease-in-out 0.2s;
 }
 
-.icon:hover{
+.icon:hover {
     transform: scale(1.05);
 }
 
-.iconRule{
+.iconRule {
     margin-right: 20px;
     transform: rotate(90deg);
 }
@@ -47,18 +47,72 @@
     padding: 5px 10px;
     cursor: pointer;
     transition: color 0.3s ease-in-out, border-bottom 0.3s ease-in-out;
+    text-decoration: none;
+    color: rgb(90, 59, 0);
+    font-weight: 800;
 }
 
 .page h3:hover {
-    color: rgb(121, 78, 0);
+    color: rgb(156, 102, 0);
     border-bottom: 1px solid rgb(93, 93, 93);
 }
 
-.logo{
+.logo {
     width: 80px;
-    border-radius:50px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.linkMenu{
     cursor:pointer;
 }
+
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    backdrop-filter: blur(6px);
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 99999;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.sidebar {
+    width: 50vw;
+    background-color: #fddab1;
+    padding: 30px 20px;
+    box-shadow: -4px 0 10px rgba(0, 0, 0, 0.1);
+    /* sombra do lado esquerdo */
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    position: relative;
+    height: 100%;
+}
+
+.sidebar a {
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 20px;
+    margin: 0;
+    transition: color 0.2s;
+}
+
+.sidebar a:hover {
+    color: #888;
+}
+
+.closeIcon {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+}
+
 
 
 @media (max-width: 754px) {
@@ -68,7 +122,7 @@
     }
 
     .menu {
-        margin-left: 10px; /* reduz a margem para alinhar à esquerda */
+        margin-left: 10px;
     }
 
     .page h3 {
@@ -77,6 +131,6 @@
 
     .menu2 {
         margin-left: 0;
-        margin-right: 10px; /* adiciona espaço do lado direito */
+        margin-right: 10px;
     }
 }
