@@ -3,40 +3,74 @@ import style from "./products.module.css"
 
 import Rosca from "../assets/roscadoce_mae.png"
 import Caseirinho from "../assets/paes_mae.png"
-//import Footer from "../footer/footer";
+import Pudim_brigadeiro from "../assets/pudim_de_brigadeiro.png"
+import Pudim from "../assets/pudim_mae2.png"
+import Pizza from "../assets/pizza.png"
+import Mini_pizza from "../assets/mini_pizza.png"
+import Bolo_de_cenoura from "../assets/bolo_de_cenoura.png"
+import Footer from "../footer/footer";
 
 export default function products() {
 
     const Produtos = [
         {
             id: 1,
-            name: "Bolo de Chocolate",
-            price: 45.90,
-            description: "Bolo macio de chocolate com cobertura cremosa",
-            image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1089&q=80",
-            mensagem: "o bolo de chocolate com cobertura cremosa"
+            name: "Pudim",
+            price: 30.00,
+            description: "Pudim tradicional, cremoso e suave, com sabor marcante e textura perfeita.",
+            image: Pudim,
+            mensagem: "o pudim"
         }, {
             id: 2,
-            name: "Rosca doce",
-            price: 45.90,
-            description: "Rosca doce caseira, macia e saborosa, com cobertura açucarada que derrete na boca.",
-            image: Rosca,
-            mensagem: "a rosca doce"
+            name: "Pudim de brigadeiro",
+            price: 30.00,
+            description: "Delicioso pudim com camada de brigadeiro, combinando cremosidade e sabor intenso de chocolate.",
+            image: Pudim_brigadeiro,
+            mensagem: "o pudim de brigadeiro"
         }, {
             id: 3,
             name: "Caseirinho",
             price: 45.90,
-            description: "Pão caseirinho fresquinho, com crosta dourada e miolo macio, perfeito para qualquer hora do dia.",
+            description: "Pão caseiro fresquinho, com crosta dourada e interior macio, ideal para qualquer momento.",
             image: Caseirinho,
             mensagem: "o caseirinho"
+        }, {
+            id: 4,
+            name: "Pizza",
+            price: 45.90,
+            description: "Pizza artesanal com recheio caprichado, ingredientes frescos e massa crocante.",
+            image: Pizza,
+            mensagem: "as pizzas"
+        }, {
+            id: 5,
+            name: "Mini Pizza",
+            price: 45.90,
+            description: "Mini pizzas deliciosas com massa crocante e recheio saboroso, perfeitas para lanches rápidos.",
+            image: Mini_pizza,
+            mensagem: "as mini pizzas"
+        }, {
+            id: 6,
+            name: "Rosca doce",
+            price: 45.90,
+            description: "Rosca doce caseira, macia, aromática e coberta com um delicioso glacê açucarado.",
+            image: Rosca,
+            mensagem: "a rosca doce"
+        }, {
+            id: 7,
+            name: "Bolo de cenoura com cobertura de chocolate",
+            price: 30.00,
+            description: "Bolo de cenoura fofinho com cobertura de chocolate cremosa e sabor marcante.",
+            image: Bolo_de_cenoura,
+            mensagem: "o bolo de cenoura"
         }
+
     ];
 
     return (
         <>
             <Header />
             <div className={style.page}>
-
+                <h1>Nossos produtos</h1>
                 <div className={style.products}>
                     {Produtos.map((produto) => (
                         <div className={style.product} key={produto.id}>
@@ -55,9 +89,8 @@ export default function products() {
                         </div>
                     ))}
                 </div>
-
-
             </div>
+            <Footer />
         </>
     )
 }

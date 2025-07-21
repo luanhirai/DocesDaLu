@@ -4,6 +4,8 @@ import style from './home.module.css'
 import pudim from '../assets/principalTeste.png'
 import Rosca from "../assets/roscadoce_mae.png"
 import Caseirinho from "../assets/paes_mae.png"
+import Pudim from "../assets/pudim_mae2.png"
+
 
 import { useNavigate } from 'react-router-dom';
 import EastOutlinedIcon from '@mui/icons-material/EastOutlined';
@@ -13,11 +15,11 @@ export default function home() {
     const Produtos = [
         {
             id: 1,
-            name: "Bolo de Chocolate",
-            price: 45.90,
-            description: "Bolo macio de chocolate com cobertura cremosa",
-            image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1089&q=80",
-            mensagem: "o bolo de chocolate com cobertura cremosa"
+            name: "Pudim",
+            price: 30.00,
+            description: "Pudim tradicional, cremoso e suave, com sabor marcante e textura perfeita.",
+            image: Pudim,
+            mensagem: "o pudim"
         }, {
             id: 2,
             name: "Rosca doce",
@@ -62,7 +64,7 @@ export default function home() {
                 </div>
             </div>
 
-            <div className={style.Destaque}>                    
+            <div className={style.Destaque}>
                 <h1>Nossos Destaques</h1>
                 <div className={style.divDest}>
                     <div className={style.products}>
@@ -86,7 +88,7 @@ export default function home() {
                 </div>
                 <button onClick={() => navigate('/produtos')} className={style.btnSecondary}>Ver todos produtos</button>
             </div>
-            <Footer/>
+            <Footer />
         </>
     );
 }

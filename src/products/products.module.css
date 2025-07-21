@@ -1,5 +1,17 @@
 .page {
     margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.page h1{
+    padding: 10px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+    color: #572307;
+    font-weight: 900;
+    border-bottom: 1px solid black;
 }
 
 .products {
@@ -21,7 +33,15 @@
 
     /* lg */
     .products {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (min-width: 2000px) {
+
+    /* lg */
+    .products {
+        grid-template-columns: repeat(5, 1fr);
     }
 }
 
