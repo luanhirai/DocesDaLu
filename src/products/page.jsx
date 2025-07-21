@@ -7,7 +7,12 @@ import Pudim_brigadeiro from "../assets/pudim_de_brigadeiro.png"
 import Pudim from "../assets/pudim_mae2.png"
 import Pizza from "../assets/pizza.png"
 import Mini_pizza from "../assets/mini_pizza.png"
+import Sequilhos from  "../assets/sequilhos.png"
+import Japonesa from "../assets/Japonesa.png"
+import Doce_de_Leite_coco from "../assets/Doce_de_Leite_coco.png"
 import Bolo_de_cenoura from "../assets/bolo_de_cenoura.png"
+
+
 import Footer from "../footer/footer";
 
 export default function products() {
@@ -16,52 +21,75 @@ export default function products() {
         {
             id: 1,
             name: "Pudim",
-            price: 30.00,
+            price: "30,00",
             description: "Pudim tradicional, cremoso e suave, com sabor marcante e textura perfeita.",
             image: Pudim,
             mensagem: "o pudim"
         }, {
             id: 2,
             name: "Pudim de brigadeiro",
-            price: 30.00,
+            price: "30,00",
             description: "Delicioso pudim com camada de brigadeiro, combinando cremosidade e sabor intenso de chocolate.",
             image: Pudim_brigadeiro,
             mensagem: "o pudim de brigadeiro"
         }, {
             id: 3,
             name: "Caseirinho",
-            price: 45.90,
+            price: "18,50 kg",
             description: "Pão caseiro fresquinho, com crosta dourada e interior macio, ideal para qualquer momento.",
             image: Caseirinho,
             mensagem: "o caseirinho"
         }, {
             id: 4,
             name: "Pizza",
-            price: 45.90,
+            price: "45,00",
             description: "Pizza artesanal com recheio caprichado, ingredientes frescos e massa crocante.",
             image: Pizza,
             mensagem: "as pizzas"
-        }, {
-            id: 5,
-            name: "Mini Pizza",
-            price: 45.90,
-            description: "Mini pizzas deliciosas com massa crocante e recheio saboroso, perfeitas para lanches rápidos.",
-            image: Mini_pizza,
-            mensagem: "as mini pizzas"
-        }, {
+        }, 
+        //{
+        //     id: 5,
+        //     name: "Mini Pizza",
+        //     price: "45.90",
+        //     description: "Mini pizzas deliciosas com massa crocante e recheio saboroso, perfeitas para lanches rápidos.",
+        //     image: Mini_pizza,
+        //     mensagem: "as mini pizzas"
+        // }, 
+        {
             id: 6,
             name: "Rosca doce",
-            price: 45.90,
+            price: "35,00 kg",
             description: "Rosca doce caseira, macia, aromática e coberta com um delicioso glacê açucarado.",
             image: Rosca,
             mensagem: "a rosca doce"
         }, {
             id: 7,
-            name: "Bolo de cenoura com cobertura de chocolate",
-            price: 30.00,
+            name: "Bolo de cenoura c/ cobertura de chocolate",
+            price: "45,00 kg",
             description: "Bolo de cenoura fofinho com cobertura de chocolate cremosa e sabor marcante.",
             image: Bolo_de_cenoura,
             mensagem: "o bolo de cenoura"
+        }, {
+            id: 8,
+            name: "Sequilhos",
+            price: "47,00 kg",
+            description: "Sequilhos",
+            image: Sequilhos,
+            mensagem: "o sequilhos"
+        }, {
+            id: 9,
+            name: "Bolacha japonesa",
+            price: "47,00 kg",
+            description: "Japonesa",
+            image: Japonesa,
+            mensagem: "a bolachinha japonesa"
+        }, {
+            id: 10,
+            name: "Doce de leite com coco e chocolate",
+            price: "75,00 kg",
+            description: "Doce de leite com coco e cobertura de chocolate",
+            image: Doce_de_Leite_coco,
+            mensagem: "o doce de leite com coco e cobertura de chocolate"
         }
 
     ];
@@ -78,7 +106,7 @@ export default function products() {
                             <div className={style.content}>
                                 <div className={style.headerProduct}>
                                     <div className={style.title}>{produto.name} </div>
-                                    <span className={style.price}>{produto.price.toFixed(2)}</span>
+                                    <span className={style.price}>{produto.price}</span>
                                 </div>
 
                                 <div className={style.description}>{produto.description}</div>
