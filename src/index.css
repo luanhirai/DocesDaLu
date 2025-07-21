@@ -1,9 +1,9 @@
 :root {
-    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+      font-family: "Quicksand", sans-serif;
 }
 
 
 body {
     margin: 0;
-    background-color: #ffe0c1;
+    background-color: #ffe2c1;
 }

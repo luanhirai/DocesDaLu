@@ -1,18 +1,19 @@
 .page {
     position: fixed;
+    z-index: 9999;
     top: 0;
     left: 0;
     width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
-    backdrop-filter: blur(20px);
+    background-color: #ffe0c1;
 }
 
 .menu {
     display: flex;
-    justify-content: space-between;
-    width: 900px;
+    justify-content: left;
+    width: 100%;
     margin-left: 70px;
     color: rgb(97, 63, 1);
 }
@@ -53,7 +54,29 @@
     border-bottom: 1px solid rgb(93, 93, 93);
 }
 
-
 .logo{
     width: 80px;
+    border-radius:50px;
+    cursor:pointer;
+}
+
+
+@media (max-width: 754px) {
+
+    .page {
+        justify-content: space-between;
+    }
+
+    .menu {
+        margin-left: 10px; /* reduz a margem para alinhar à esquerda */
+    }
+
+    .page h3 {
+        display: none;
+    }
+
+    .menu2 {
+        margin-left: 0;
+        margin-right: 10px; /* adiciona espaço do lado direito */
+    }
 }
