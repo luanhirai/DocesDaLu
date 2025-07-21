@@ -84,7 +84,7 @@ export default function home() {
                         ))}
                     </div>
                 </div>
-                <a href="/produtos" className={style.btnSecondary}>Ver todos produtos</a>
+                <button onClick={() => navigate('/produtos')} className={style.btnSecondary}>Ver todos produtos</button>
             </div>
             <Footer/>
         </>
