@@ -28,9 +28,9 @@ export default function Header() {
           <div className={style.icon} onClick={() => navigate('/produtos')}>
             <ShoppingBagOutlinedIcon />
           </div>
-          <div className={style.iconRule}>
+          {/* <div className={style.iconRule}>
             <HorizontalRuleIcon />
-          </div>
+          </div> */}
           <div className={style.icon} onClick={() => setMenuOpen(true)}>
             <MenuIcon />
           </div>

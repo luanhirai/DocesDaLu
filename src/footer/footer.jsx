@@ -16,7 +16,7 @@ export default function Footer() {
                     </div>
                 </div>
                 <div className={style.bottom}>
-                    <p>&copy; 2023 Doces da Lu. Todos os direitos reservados.</p>
+                    <p>&copy; 2025 Doces da Lu. Todos os direitos reservados.</p>
                 </div>
             </div>
         </footer>
