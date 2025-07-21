@@ -2,8 +2,10 @@ import Header from '../header/header'
 import Footer from '../footer/footer'
 import style from './home.module.css'
 import pudim from '../assets/principalTeste.png'
-import Rosca from "../assets/roscadoce_mae.png"
-import Caseirinho from "../assets/paes_mae.png"
+import Pizza from "../assets/pizza.png"
+
+import Doce_de_Leite_coco from "../assets/Doce_de_Leite_coco.png"
+
 import Pudim from "../assets/pudim_mae2.png"
 
 
@@ -16,24 +18,24 @@ export default function home() {
         {
             id: 1,
             name: "Pudim",
-            price: 30.00,
+            price: "30.00",
             description: "Pudim tradicional, cremoso e suave, com sabor marcante e textura perfeita.",
             image: Pudim,
             mensagem: "o pudim"
         }, {
             id: 2,
-            name: "Rosca doce",
-            price: 45.90,
-            description: "Rosca doce caseira, macia e saborosa, com cobertura açucarada que derrete na boca.",
-            image: Rosca,
-            mensagem: "a rosca doce"
+            name: "Doce de leite com coco e chocolate",
+            price: "75,00 kg",
+            description: "Doce de leite com coco e cobertura de chocolate",
+            image: Doce_de_Leite_coco,
+            mensagem: "o doce de leite com coco e cobertura de chocolate"
         }, {
-            id: 3,
-            name: "Caseirinho",
-            price: 45.90,
-            description: "Pão caseirinho fresquinho, com crosta dourada e miolo macio, perfeito para qualquer hora do dia.",
-            image: Caseirinho,
-            mensagem: "o caseirinho"
+            id: 4,
+            name: "Pizza",
+            price: "45,00",
+            description: "Pizza artesanal com recheio caprichado, ingredientes frescos e massa crocante.",
+            image: Pizza,
+            mensagem: "as pizzas"
         }
     ];
 
@@ -74,7 +76,7 @@ export default function home() {
                                 <div className={style.content}>
                                     <div className={style.headerProduct}>
                                         <div className={style.title}>{produto.name} </div>
-                                        <span className={style.price}>{produto.price.toFixed(2)}</span>
+                                        <span className={style.price}>{produto.price}</span>
                                     </div>
 
                                     <div className={style.description}>{produto.description}</div>
