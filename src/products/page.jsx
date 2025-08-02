@@ -73,14 +73,14 @@ export default function products() {
             id: 8,
             name: "Sequilhos",
             price: "47,00 kg",
-            description: "Sequilhos",
+            description: "Deliciosos sequilhos artesanais, feitos com ingredientes selecionados. Leves, macios e com aquele sabor caseiro que derrete na boca.",
             image: Sequilhos,
             mensagem: "o sequilhos"
         }, {
             id: 9,
             name: "Bolacha japonesa",
             price: "47,00 kg",
-            description: "Japonesa",
+            description: "Bolachinhas japonesas crocantes, com textura única e sabor delicado. Perfeitas para acompanhar um chá ou café.",
             image: Japonesa,
             mensagem: "a bolachinha japonesa"
         }, {
@@ -91,7 +91,6 @@ export default function products() {
             image: Doce_de_Leite_coco,
             mensagem: "o doce de leite com coco e cobertura de chocolate"
         }
-
     ];
 
     return (
