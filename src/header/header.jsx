@@ -53,6 +53,7 @@ export default function Header() {
               Contato
             </h3>
             <h3 className={style.linkMenu} onClick={() => { navigate('/'); setMenuOpen(false); }}>Início</h3>
+            <h3 className={style.linkMenu} onClick={() => { navigate('/login'); setMenuOpen(false); }}>Login</h3>
           </div>
         </div>
       )}
