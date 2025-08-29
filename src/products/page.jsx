@@ -39,7 +39,7 @@ export default function products() {
             price: "38,00",
             description: "Bolo de cenoura fofinho com cobertura de chocolate cremosa e sabor marcante.",
             image: Manjar_de_chocolate,
-            mensagem: "o bolo de cenoura"
+            mensagem: "o manjar de chocolate"
         },  {
             id: 11,
             name: "Bolo de cenoura c/ cobertura de chocolate e coco",
