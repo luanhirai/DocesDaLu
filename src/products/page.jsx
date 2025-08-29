@@ -10,8 +10,9 @@ import Mini_pizza from "../assets/mini_pizza.png"
 import Sequilhos from  "../assets/sequilhos.png"
 import Japonesa from "../assets/Japonesa.png"
 import Doce_de_Leite_coco from "../assets/Doce_de_Leite_coco.png"
-import Bolo_de_cenoura from "../assets/bolo_de_cenoura.png"
-
+import Manjar_de_chocolate from "../assets/ManjarDeChocolate.png"
+import Bolo_de_cenoura_coco from "../assets/BoloDeCenouraComChocolateECoco.png"
+import Bolo_de_cenoura_com_chocolate from "../assets/BoloDeCenouraComChocolate.png"
 
 import Footer from "../footer/footer";
 
@@ -34,11 +35,25 @@ export default function products() {
             mensagem: "o pudim de brigadeiro"
         }, {
             id: 3,
-            name: "Caseirinho",
-            price: "18,50 kg",
-            description: "Pão caseiro fresquinho, com crosta dourada e interior macio, ideal para qualquer momento.",
-            image: Caseirinho,
-            mensagem: "o caseirinho"
+            name: "Manjar de chocolate",
+            price: "38,00",
+            description: "Bolo de cenoura fofinho com cobertura de chocolate cremosa e sabor marcante.",
+            image: Manjar_de_chocolate,
+            mensagem: "o bolo de cenoura"
+        },  {
+            id: 11,
+            name: "Bolo de cenoura c/ cobertura de chocolate e coco",
+            price: "35,00",
+            description: "Bolo de cenoura fofinho com cobertura de chocolate e finalizado com coco.",
+            image: Bolo_de_cenoura_coco,
+            mensagem: "o bolo de cenoura com cobertura de chocolate e coco"
+        },{
+            id: 12,
+            name: "Bolo de cenoura c/ cobertura de chocolate",
+            price: "35,00",
+            description: "Bolo de cenoura fofinho com cobertura de chocolate cremosa e sabor marcante.",
+            image: Bolo_de_cenoura_com_chocolate,
+            mensagem: "o bolo de cenoura com cobertura de chocolate"
         }, {
             id: 4,
             name: "Pizza",
@@ -62,14 +77,14 @@ export default function products() {
             description: "Rosca doce caseira, macia, aromática e coberta com um delicioso glacê açucarado.",
             image: Rosca,
             mensagem: "a rosca doce"
-        }, {
+        },{
             id: 7,
-            name: "Bolo de cenoura c/ cobertura de chocolate",
-            price: "45,00 kg",
-            description: "Bolo de cenoura fofinho com cobertura de chocolate cremosa e sabor marcante.",
-            image: Bolo_de_cenoura,
-            mensagem: "o bolo de cenoura"
-        }, {
+            name: "Caseirinho / mínimo 10",
+            price: "18,50 kg",
+            description: "Pão caseiro fresquinho, com crosta dourada e interior macio, ideal para qualquer momento.",
+            image: Caseirinho,
+            mensagem: "o caseirinho"
+        },  {
             id: 8,
             name: "Sequilhos",
             price: "47,00 kg",
@@ -90,7 +105,7 @@ export default function products() {
             description: "Doce de leite com coco e cobertura de chocolate",
             image: Doce_de_Leite_coco,
             mensagem: "o doce de leite com coco e cobertura de chocolate"
-        }
+        },
     ];
 
     return (
