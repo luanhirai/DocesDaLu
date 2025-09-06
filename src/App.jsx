@@ -5,6 +5,7 @@ import Header from './header/header'
 import Home from './home/home'
 import Produtos from './products/page'
 import Login from './auth/page'
+import NewProdutos from './newProducts/page'
 
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
         <Route path="/header" element={<Header />} />
         <Route path="/produtos" element={<Produtos/>} />
         <Route path="/login" element={<Login/>} />
+        <Route path="/NovoProduto" element={<NewProdutos/>} />
 
       </Routes>
     </Router>

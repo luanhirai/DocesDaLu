@@ -1,11 +1,14 @@
 import { useState } from "react";
 import style from "./Login.module.css";
 import Cookies from "js-cookie";
+import { useNavigate } from 'react-router-dom';
+
 
 
 export default function LoginRegister() {
     const [loginData, setLoginData] = useState({ username: "", password: "" });
     const [error, setError] = useState("");
+  const navigate = useNavigate();
 
     function parseJwt(token) {
         try {
@@ -35,8 +38,7 @@ export default function LoginRegister() {
 
             Cookies.set("isAdmin", decoded.isAdmin, { expires: 1 });
             localStorage.setItem("token", data.token);
-            console.log("Login realizado. isAdmin:", decoded.isAdmin);
-
+            navigate('/');
         } catch (err) {
             console.error(err);
             setError("Erro ao fazer login");

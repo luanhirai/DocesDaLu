@@ -3,6 +3,7 @@ import logo from '../assets/logo2.png'
 import ShoppingBagOutlinedIcon from '@mui/icons-material/ShoppingBagOutlined';
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
+import Cookie from 'js-cookie';
 
 import HorizontalRuleIcon from '@mui/icons-material/HorizontalRule';
 
@@ -12,6 +13,8 @@ import { useState } from 'react';
 export default function Header() {
   const navigate = useNavigate();
   const [menuOpen, setMenuOpen] = useState(false);
+  const isAdmin = Cookie.get('isAdmin');
+  console.log(isAdmin);
 
   return (
     <>
@@ -19,7 +22,7 @@ export default function Header() {
         <div className={style.menu}>
           <img className={style.logo} src={logo} alt="" onClick={() => navigate('/')} />
           <h3 onClick={() => navigate('/produtos')}>Produtos</h3>
-          <h3 onClick={() => { window.open("https://api.whatsapp.com/send?phone=5518996513686&text=Olá, gostaria de saber mais sobre os produtos", "_blank")}}>
+          <h3 onClick={() => { window.open("https://api.whatsapp.com/send?phone=5518996513686&text=Olá, gostaria de saber mais sobre os produtos", "_blank") }}>
             Contato
           </h3>
         </div>
@@ -42,6 +45,7 @@ export default function Header() {
           <div className={style.sidebar}>
             <CloseIcon className={style.closeIcon} onClick={() => setMenuOpen(false)} />
             <img className={style.logo} src={logo} alt="" />
+            <h3 className={style.linkMenu} onClick={() => { navigate('/'); setMenuOpen(false); }}>Início</h3>
             <h3 className={style.linkMenu} onClick={() => { navigate('/produtos'); setMenuOpen(false); }}>Produtos</h3>
             <h3
               className={style.linkMenu}
@@ -52,8 +56,15 @@ export default function Header() {
             >
               Contato
             </h3>
-            <h3 className={style.linkMenu} onClick={() => { navigate('/'); setMenuOpen(false); }}>Início</h3>
-            <h3 className={style.linkMenu} onClick={() => { navigate('/login'); setMenuOpen(false); }}>Login</h3>
+            {isAdmin && 
+              <h3 className={style.linkMenu} onClick={() => { navigate('/NovoProduto'); setMenuOpen(false); }}>Novo produto</h3>
+            }
+            {!isAdmin &&
+              <h3 className={style.linkMenu} onClick={() => { navigate('/login'); setMenuOpen(false); }}>Login</h3>
+            }
+            {isAdmin && 
+              <h3 className={style.linkMenu} onClick={() => { navigate('/'); setMenuOpen(false); }}>Sair</h3>
+            }
           </div>
         </div>
       )}
