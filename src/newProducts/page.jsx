@@ -56,6 +56,14 @@ export default function NewProducts() {
     return (
         <>
             <div className={style.newProducts}>
+                <button 
+                    type="button" 
+                    className={style.btnBackTop} 
+                    onClick={() => navigate(-1)}
+                >
+                    Voltar
+                </button>
+
                 <h1>Doces da Lu</h1>
                 <p>Adicione novos produtos à sua lojinha virtual</p>
 
@@ -83,8 +91,8 @@ export default function NewProducts() {
                                 <label htmlFor="imagem">Imagem</label>
                                 <input type="file" id="imagem" name="imagem" onChange={handleChange} />
                             </div>
-                            <div>
-                                <button type="submit">Adicionar Produto</button>
+                            <div className={style.buttons}>
+                                <button type="submit" className={style.btnAdd}>Adicionar Produto</button>
                             </div>
                         </form>
                     </div>
@@ -92,6 +100,5 @@ export default function NewProducts() {
             </div>
             <Footer />
         </>
-
     )
 }

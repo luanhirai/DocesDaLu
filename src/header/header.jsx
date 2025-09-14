@@ -5,8 +5,6 @@ import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
 import Cookie from 'js-cookie';
 
-import HorizontalRuleIcon from '@mui/icons-material/HorizontalRule';
-
 import { useNavigate } from 'react-router-dom';
 import { useState } from 'react';
 
@@ -14,8 +12,14 @@ export default function Header() {
   const navigate = useNavigate();
   const [menuOpen, setMenuOpen] = useState(false);
   const isAdmin = Cookie.get('isAdmin');
-  console.log(isAdmin);
 
+
+  const handleLogout = () => {
+    Cookie.remove('isAdmin');
+    Cookie.remove('token');
+    setMenuOpen(false);
+    navigate('/');
+  };
   return (
     <>
       <div className={style.page}>
@@ -56,15 +60,16 @@ export default function Header() {
             >
               Contato
             </h3>
-            {isAdmin && 
+            {isAdmin &&
               <h3 className={style.linkMenu} onClick={() => { navigate('/NovoProduto'); setMenuOpen(false); }}>Novo produto</h3>
             }
             {!isAdmin &&
               <h3 className={style.linkMenu} onClick={() => { navigate('/login'); setMenuOpen(false); }}>Login</h3>
             }
-            {isAdmin && 
-              <h3 className={style.linkMenu} onClick={() => { navigate('/'); setMenuOpen(false); }}>Sair</h3>
+            {isAdmin &&
+              <h3 className={style.linkMenu} onClick={handleLogout}>Sair</h3>
             }
+
           </div>
         </div>
       )}

@@ -2,19 +2,6 @@
 import { useEffect, useState } from 'react';
 import Header from "../header/header";
 import style from "./products.module.css"
-
-import Rosca from "../assets/roscadoce_mae.png"
-import Caseirinho from "../assets/paes_mae.png"
-import Pudim_brigadeiro from "../assets/pudim_de_brigadeiro.png"
-import Pudim from "../assets/pudim_mae2.png"
-import Pizza from "../assets/pizza.png"
-import Mini_pizza from "../assets/mini_pizza.png"
-import Sequilhos from "../assets/sequilhos.png"
-import Japonesa from "../assets/Japonesa.png"
-import Doce_de_Leite_coco from "../assets/Doce_de_Leite_coco.png"
-import Bolo_de_cenoura from "../assets/bolo_de_cenoura.png"
-
-
 import Footer from "../footer/footer";
 
 export default function Products() {
